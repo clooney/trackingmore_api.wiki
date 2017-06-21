@@ -4,7 +4,7 @@ TrackingMore is an all in one package tracking website which provides [package t
 
 **Python wrapper for TrackingMore API**
 
-Python library enables users to perform the following operations with courier code(s) and tracking number(s).
+[Python library](https://www.trackingmore.com/api-python.html) enables users to perform the following operations with courier code(s) and tracking number(s).
   ● Creating a tracking item.
   ● Creating multiple tracking items.
   ● Updating a tracking item.
@@ -18,7 +18,6 @@ You can download the developer kit to your desired file folder and then install 
 //www.trackingmore.com/api-class_python.html
 
 Before getting tracking info of a package, you must create a tracking item in TrackingMore's system. It will then be also visible in the dashboard. Each shipment is identifiable through its courier code and tracking number.
-![](http://ibb.co/ggZLyQ)
 
 **Create multiple tracking items**
 
@@ -52,3 +51,4 @@ List all trackings: each IP, maximum 1 request with up to 2000 trackings per sec
 5. Please customers' by sending automatic notifications.
 6. Customize tracking features based on your specific needs.
 7. Get your own account manager.
+
